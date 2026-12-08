@@ -1,0 +1,1 @@
+message("Git and GitHub are ready!")
